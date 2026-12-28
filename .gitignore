@@ -1,73 +1,96 @@
 
-# ==============================
-# Python virtual environment
-# ==============================
+# ==========================================
+# BREASTMRI-AI - GITIGNORE
+# ==========================================
+
+# Medical data - STRICTLY PRIVATE
+/data/
+*.dcm
+*.dicom
+
+# Dataset and export archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Trained models and weights
+/models/
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+*.weights
+*.onnx
+*.tflite
+
+# Experimental results
+/results/
+/experiments/
+/reports/figures/
+/training_histories.json
+
+# MLflow
+mlruns/
+mlartifacts/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Medical images and generated figures
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.tif
+*.tiff
+
+# Individual predictions
+*.npz
+*.npy
+
+# Python environments
 .venv/
 venv/
 env/
 
 # Python cache
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
-# ==============================
+# Jupyter Notebook
+.ipynb_checkpoints/
+
 # IDE
-# ==============================
 .idea/
 .vscode/
 
-# ==============================
-# Confidential medical data
-# ==============================
-data/
-*.dcm
-*.dicom
-*.nii
-*.nii.gz
-
-# ==============================
-# Trained models
-# ==============================
-models/
-*.keras
-*.h5
-*.ckpt
-*.tflite
-
-# ==============================
-# MLflow experiments
-# ==============================
-experiments/
-mlruns/
-mlartifacts/
-*.db
-*.sqlite
-*.sqlite3
-
-# ==============================
-# Reports and sensitive outputs
-# ==============================
-reports/figures/
-
-# ==============================
-# Jupyter Notebook
-# ==============================
-.ipynb_checkpoints/
-
-# ==============================
-# Environment variables
-# ==============================
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 .streamlit/secrets.toml
+*.pem
+*.key
 
-# ==============================
-# Logs and temporary files
-# ==============================
+# Logs
 *.log
-*.tmp
+logs/
+
+# Operating system
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Build files
+build/
+dist/
+*.egg-info/
+# Keep model source code
+!/src/models/
