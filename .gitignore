@@ -1,0 +1,73 @@
+
+# ==============================
+# Python virtual environment
+# ==============================
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ==============================
+# IDE
+# ==============================
+.idea/
+.vscode/
+
+# ==============================
+# Confidential medical data
+# ==============================
+data/
+*.dcm
+*.dicom
+*.nii
+*.nii.gz
+
+# ==============================
+# Trained models
+# ==============================
+models/
+*.keras
+*.h5
+*.ckpt
+*.tflite
+
+# ==============================
+# MLflow experiments
+# ==============================
+experiments/
+mlruns/
+mlartifacts/
+*.db
+*.sqlite
+*.sqlite3
+
+# ==============================
+# Reports and sensitive outputs
+# ==============================
+reports/figures/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Environment variables
+# ==============================
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ==============================
+# Logs and temporary files
+# ==============================
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
